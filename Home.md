@@ -1,0 +1,3 @@
+Welcome to the wiki for Charles Hill's 2021-2022 Senior Design for a B.Sc. in Computer Science - A research project studying the relationship between training and test dataset similarity and computer vision recognition performance, specifically for Synthetic Aperture Radar (SAR) imagery. This wiki will serve as user documentation on how to use the tools developed for this project, provide answers to commonly posed questions, and act as a knowledge repository for other important information. 
+
+Thanks for stopping by!
