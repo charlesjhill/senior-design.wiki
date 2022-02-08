@@ -78,11 +78,11 @@ Wavelength has important implications for how the signal interacts with the surf
 - Volume scattering (caused by leaves and branches, for instance) is sensitive to VH or HV
 - Double bounce is sensitive to HH
 
-INSERT IMAGE HERE
+![Demonstration of different types of scattering](https://github.com/charlesjhill/senior-design/blob/main/Imagery/f1cb43e531d241458e90fe8c0bcc9af9.png)
 
 The wavelength and penetration depth of a signal also impacts which types of scattering are going to be more prevalent as well. Low penetration is more exposed to rough surface scattering, whereas penetrating signals get more volume and double-bounce scattering (if you are imaging a forest, for instance)
 
-INSERT IMAGE HERE
+![Demonstration of wavelength on scattering](https://github.com/charlesjhill/senior-design/blob/main/Imagery/dc75e65b9f944e70af220b14dcbe89e4.png)
 
 ### Data Format
 
