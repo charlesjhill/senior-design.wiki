@@ -11,3 +11,7 @@ For definitions of terms used in the project, see the [Glossary](Glossary-of-Ter
 ## Is this analysis limited to SAR data?
 
 Due to time restraints on the project, yes. The main contributions could be applied to other domains, such as natural language or audio processing.
+
+## Where is the source code?
+
+The code used to perform the analysis and generate synthetic data is currently proprietary and for the express usage of Etegent Technologies, Ltd., who is sponsoring this research project. Results of analysis using publicly available datasets and (probably) limited source code will be available pending release by the appropriate authorities.
