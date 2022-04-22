@@ -1,6 +1,6 @@
 # Glossary of Terms
 
-*Articulation State* \- A numeric measure from one to ten of how "articulated" a vehicle is. If the vehicle has a turret, for instance, and "Articulation State" captures how much the turret is rotated and otherwise perturbed from its default, front-facing state.
+*Articulation State* \- A discrete numeric measure from zero to ten of how "articulated" or perturbed from its default state, that a vehicle is. For example, If the vehicle has a turret, "Articulation State" captures how much the turret is rotated and otherwise perturbed from its default, front-facing state. A value of zero corresponds to the default or "normal" state of the vehicle, whereas a value of ten would represent a valid, but highly deformed and perturbed configuration of that vehicle, such as having all its doors open, its hood open, having the turret rotated and at a steep angle, etc.
 
 *Azimuth* \- the along-track direction in which a sensor platform is moving
 
